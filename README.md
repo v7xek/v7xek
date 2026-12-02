@@ -26,25 +26,17 @@
 
 ### ⟩ what i do
 
-- **low-level systems** — c, c++ and hand-written x86-64. i build cpus in software: datapaths, control units, 5-stage pipelines with hazards and forwarding, booth's multiplication, restoring division, rendered live in opengl.
-- **compilers** — lexers, parsers, shunting-yard, register allocation, symbol tables. plain english in, assembly out.
-- **dark-web intelligence** — tor collection pipelines, onion service crawling, pluggable transports (obfs4, snowflake, webtunnel) that get through deep packet inspection, tamper-proof sha-256 evidence chains, likelihood-ratio attribution over knowledge graphs.
-- **applied cryptography** — blind signatures (rfc 9474), threshold key sharing, verifiable decryption, ed25519 quorums, hash-chained ledgers. systems anyone can audit and nobody can quietly rig.
-- **backend** — spring boot, fastapi, express, mongodb. auth, otp flows, rest apis, deployed on aws.
-- **frontend** — react, typescript, tailwind, offline-first pwas that install like native apps.
-- **optimization** — vehicle routing, or-tools, real road networks. maths that saves fuel.
+- **systems** — c · c++ · x86-64 assembly · computer architecture · pipelining · opengl
+- **compilers** — lexing · parsing · shunting-yard · code generation · register allocation
+- **security** — tor · onion services · pluggable transports · osint · evidence hashing
+- **cryptography** — blind signatures · threshold schemes · ed25519 · zero-knowledge proofs · hash chains
+- **backend** — spring boot · fastapi · node · express · mongodb · rest apis · auth
+- **frontend** — react · typescript · tailwind · pwas
+- **algorithms** — data structures · graph search · vehicle routing · or-tools
 
 ### ⟩ attack testing
 
-> recon → map the attack surface → exploit → write the fix → attack it again
-
-| surface | what i throw at it |
-|:--|:--|
-| **web apps** | sqli · xss · csrf · ssrf · idor · auth and session bypass · jwt tampering · file-upload abuse · rate-limit evasion |
-| **apis** | broken object-level auth · mass assignment · injection · replaying and forging requests |
-| **crypto & protocols** | replay · forgery · double-voting · ledger tampering · key-share compromise · malicious validators |
-| **network** | mitm · tls interception detection · dns leaks · firewall and dpi evasion with pluggable transports |
-| **recon & osint** | onion service enumeration · fingerprinting misconfigs · metadata and identity leaks |
+`web` · `api` · `crypto` · `network` · `osint`
 
 <p>
 <img src="https://img.shields.io/badge/kali-0d1117?style=for-the-badge&logo=kalilinux&logoColor=557c94"/>
