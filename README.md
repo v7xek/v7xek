@@ -30,14 +30,6 @@ I only point these at labs, my own apps and systems I have permission to test.
 
 My websites and apps have lived on Google Play, AWS, Google Cloud, Cloudflare, Vercel, Netlify, Render and GitHub Pages.
 
-## Projects
-
-**[Virtual ALU Simulator](https://github.com/v7xek/ALUSIM)**<br>
-Type plain English, watch it become assembly, then run it one step at a time. C++ and OpenGL, built by a team of four, with 131 passing tests.
-
-**[Product store](https://github.com/v7xek/mongo-crud-website)**<br>
-A small shop where stock drops as orders come in. Node.js, Express and MongoDB.
-
 ## Installing next
 
 <img src="assets/next.svg" width="100%" alt="pacman downloading what I am learning next: C++ for DSA, Python, Django, PostgreSQL, PortSwigger labs and AI security">
