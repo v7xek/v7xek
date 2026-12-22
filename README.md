@@ -1,41 +1,7 @@
-<img src="assets/hero.svg" width="100%" alt="Pac-Man eats a field of pellets and leaves the Arch Linux logo and the name Vivek behind. Underneath it says: i use arch btw">
+<img src="assets/id.svg" width="100%" alt="Identity: v7xek (vivek), security researcher and full-stack developer. Focus: systems, cryptography, offensive security, AI. Open to internships and collaborations.">
 
-I build websites and Android apps, ship them to whichever cloud will have me, then go looking for the holes before someone else does. Second-year software engineering student, headed for security and AI.
+Security researcher and developer. I build systems and cryptography from the ground up, take web apps and binaries apart in the lab, and ship full-stack products to the cloud.
 
-## My setup
+<img src="assets/domains.svg" width="100%" alt="Domains: systems (kernel, RISC-V emulator, C compiler, allocator); cryptography (AES, RSA, Ed25519 from scratch, Shamir, Double Ratchet); blockchain (Merkle, consensus, threshold signatures, wallets); offensive (recon, web exploitation, RAT/C2, malware RE); web and cloud (Django, React, workers, Docker, AWS, GCP); AI security (prompt-injection, jailbreaks, LLM guardrails).">
 
-<img src="assets/setup.svg" width="100%" alt="An animated Hyprland desktop with three tiled windows: system info, coloured pipes and a music visualiser">
-
-CachyOS is Arch underneath, so yes, it counts. Hyprland tiles the windows, Caelestia makes them pretty, and `ILoveCandy` is on in `pacman.conf`, because a progress bar should be Pac-Man.
-
-## Toolbox
-
-<img src="assets/toolbox.svg" width="100%" alt="Pac-Man chases four ghosts named sqli, xss, open port and weak login, and eats them one by one">
-
-| I want to | I reach for |
-|---|---|
-| Find what's exposed | nmap, masscan, subfinder, httpx, dnsx, katana, gowitness |
-| Break a web app | Burp Suite, nuclei, ffuf, gobuster, sqlmap, dalfox, nikto, wpscan, mitmproxy |
-| Watch the traffic | Wireshark, bettercap, aircrack-ng |
-| Crack a password | hashcat, john, hydra |
-| Take a program apart | Ghidra, radare2, gdb, binwalk |
-| Get a shell in a lab | Metasploit, searchsploit, impacket |
-| Stay quiet | Tor, proxychains, macchanger |
-
-I only point these at labs, my own apps and systems I have permission to test.
-
-## Shipped on
-
-<img src="assets/platforms.svg" width="100%" alt="Platforms and technologies I have used roll past and get eaten by two Pac-Men">
-
-My websites and apps have lived on Google Play, AWS, Google Cloud, Cloudflare, Vercel, Netlify, Render and GitHub Pages.
-
-## Installing next
-
-<img src="assets/next.svg" width="100%" alt="pacman downloading what I am learning next: C++ for DSA, Python, Django, PostgreSQL, PortSwigger labs and AI security">
-
-## Thank you, Linux
-
-Linux is thousands of people giving their best work away for free. Arch adds the part I love: I decide what's on my machine, and when something breaks, the wiki already knows why. Everything on this page runs on that work, so the last word goes to the people who did it.
-
-<img src="assets/thanks.svg" width="100%" alt="pacman hooks thanking Linus Torvalds, GNU, Judd Vinet, the Arch packagers, the ArchWiki editors, the AUR maintainers, CachyOS, Vaxry and you">
+<img src="assets/arsenal.svg" width="100%" alt="Arsenal: recon (nmap, masscan, subfinder, httpx, katana, gowitness); web (Burp, nuclei, ffuf, sqlmap, dalfox, mitmproxy); reverse-engineering and malware (Ghidra, radare2, gdb, binwalk); exploit (Metasploit, impacket, searchsploit); cracking (hashcat, john, hydra); traffic (Wireshark, bettercap, aircrack-ng); privacy (Tor, proxychains, macchanger). Authorized labs and my own systems only.">
